@@ -1,0 +1,69 @@
+Garments OT Tracker Proprietary License
+All Rights Reserved
+
+Copyright (c) 2026 Mostak (@yourmostak2). All rights reserved.
+
+This license covers Garments OT Tracker (the app and its APK files), its source
+code, design, graphics, screenshots, documentation and every other material
+published in this repository or its releases (together, the "Work").
+
+The Work is NOT open source. It is licensed, not sold.
+
+1. LIMITED PERMISSION
+   You may download the unmodified APK from the official releases page,
+   https://github.com/yourmostak2/GarmentsOvertimeTracker/releases ,
+   and install and use it on devices you own or control, only for your own
+   personal, non-commercial record keeping. No other permission is granted,
+   whether expressly, by implication or otherwise.
+
+2. NOT ALLOWED WITHOUT PRIOR WRITTEN PERMISSION
+   You may not:
+   a. copy, reproduce, publish or distribute the Work or any part of it,
+      including re-uploading or mirroring the APK on any website, app store,
+      channel, group or file sharing service;
+   b. modify, translate, adapt, repackage, re-sign or create derivative works
+      from the Work;
+   c. decompile, disassemble or reverse engineer the app, or try to extract its
+      source code, except only where the law gives you this right and does not
+      allow it to be excluded;
+   d. sell, rent, lease, lend, sublicense or otherwise use the Work for
+      commercial purposes, including adding advertisements or charging fees;
+   e. remove or change any copyright, license or author notice;
+   f. use the name "Garments OT Tracker", its icon or its design for another
+      product, or in a way that suggests you made the app or that the developer
+      endorses you;
+   g. use any part of the Work to train or build machine learning models or to
+      create a competing app.
+
+   You may share a link to the official releases page.
+
+3. GITHUB
+   This repository is public on GitHub. GitHub's Terms of Service allow other
+   GitHub users to view and fork public repositories through GitHub's own
+   features. This license grants no rights beyond what those Terms require.
+
+4. THIRD-PARTY SOFTWARE
+   The app uses third-party components, including Capacitor, the Capacitor
+   Firebase Authentication plugin, Firebase SDKs, Google Play services,
+   AndroidX libraries, Lucide icons and the Anek Bangla font. Each remains the
+   property of its owners under its own license or terms. Nothing in this
+   license limits the rights those licenses give you for those components.
+
+5. TERMINATION
+   If you break this license, your permission ends automatically. You must then
+   stop using the Work and delete every copy you have.
+
+6. NO WARRANTY
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+   ACCURACY AND NON-INFRINGEMENT. Amounts shown by the app are estimates based
+   on the numbers you enter. They are not official payroll records.
+
+7. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE
+   FOR ANY CLAIM, LOSS OR DAMAGE, INCLUDING LOSS OF DATA OR INCOME, ARISING
+   FROM THE WORK OR ITS USE.
+
+8. PERMISSION REQUESTS
+   To ask for permission, contact the copyright holder through GitHub
+   (@yourmostak2). All rights not expressly granted are reserved.
