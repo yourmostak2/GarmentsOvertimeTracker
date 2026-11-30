@@ -184,4 +184,4 @@ This app is not connected with any factory or company.
 
 [Capacitor](https://capacitorjs.com/) • [Firebase](https://firebase.google.com/) • [Lucide icons](https://lucide.dev/) • [Anek Bangla font](https://fonts.google.com/specimen/Anek+Bangla)
 
-<p align="center"><br><b>Made by <a href="https://github.com/yourmostak2">Mostak</a></b><br>⭐ If the app helps you, give this repository a star.</p>
+<p align="center"><br><img src="Docs/logo.png" width="72" height="72" alt="Garments OT Tracker logo"><br><b>Made by <a href="https://github.com/yourmostak2">Mostak</a></b><br>⭐ If the app helps you, give this repository a star.</p>
