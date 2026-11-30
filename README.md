@@ -14,7 +14,7 @@ A simple Android app made for garments workers, in English and বাংলা, 
   <a href="https://github.com/yourmostak2/GarmentsOvertimeTracker/releases"><img src="https://img.shields.io/github/downloads/yourmostak2/GarmentsOvertimeTracker/total?style=flat-square&label=downloads&color=2E7D32" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Android-6.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 6.0 or newer">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-All%20Rights%20Reserved-B71C1C?style=flat-square" alt="License: All Rights Reserved"></a>
-  <a href="https://t.me/movievaultupdate"><img src="https://img.shields.io/badge/Telegram-updates-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram updates"></a>
+  <a href="https://t.me/mygithubproject"><img src="https://img.shields.io/badge/Telegram-updates-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram updates"></a>
 </p>
 
 <p align="center">
@@ -176,7 +176,7 @@ Read the full **[LICENSE](LICENSE)**.
 
 ## 💬 Help and feedback
 
-Found a problem or have an idea? Open an [issue](https://github.com/yourmostak2/GarmentsOvertimeTracker/issues). Issues are public, so do not post passwords or personal salary details. Release news: [@movievaultupdate](https://t.me/movievaultupdate).
+Found a problem or have an idea? Open an [issue](https://github.com/yourmostak2/GarmentsOvertimeTracker/issues). Issues are public, so do not post passwords or personal salary details. Release news: [@mygithubproject](https://t.me/mygithubproject).
 
 This app is not connected with any factory or company.
 

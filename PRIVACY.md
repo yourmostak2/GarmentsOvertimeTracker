@@ -1,6 +1,6 @@
 # Privacy Policy: Garments OT Tracker
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 Garments OT Tracker is an app for keeping your own attendance, overtime and salary records. This page explains what data the app uses, where it goes and what you can control. The developer is Mostak ([@yourmostak2](https://github.com/yourmostak2)).
 
@@ -84,4 +84,4 @@ If this policy changes, this page will be updated with a new date.
 
 ## Contact
 
-For questions or requests, open an [issue](https://github.com/yourmostak2/GarmentsOvertimeTracker/issues) or message through [Telegram](https://t.me/movievaultupdate). Issues are public, so do not post your email address, password or salary details there.
+For questions or requests, open an [issue](https://github.com/yourmostak2/GarmentsOvertimeTracker/issues) or message through [Telegram](https://t.me/mygithubproject). Issues are public, so do not post your email address, password or salary details there.
