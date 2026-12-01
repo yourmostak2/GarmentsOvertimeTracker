@@ -1,48 +1,48 @@
 <p align="center">
-  <img src="Docs/banner.png" width="100%" alt="Garments OT Tracker. A day from 8 AM to 12 AM: general duty until 5 PM, then 7 OT hours, with tiffin bill and night bill.">
+  <img src="Docs/logo-large.png" width="144" height="144" alt="Garments OT Tracker logo">
 </p>
 
-<p align="center"><b>Know your overtime. Know your bills. Know what your month adds up to.</b><br>
-A simple Android app made for garments workers, in English and বাংলা, with no ads.</p>
+<h1 align="center">Garments OT Tracker</h1>
+
+<p align="center"><b>ডিউটি, ওভারটাইম আর বেতনের হিসাব, আপনার ফোনেই।</b><br>
+A simple attendance and overtime app for garments workers.<br>
+বাংলা ও English &nbsp;·&nbsp; No ads &nbsp;·&nbsp; Android 6.0+</p>
 
 <p align="center">
-  <a href="https://github.com/yourmostak2/GarmentsOvertimeTracker/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-APK-5765E6?style=for-the-badge" height="48" alt="Download APK"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/yourmostak2/GarmentsOvertimeTracker/releases/latest"><img src="https://img.shields.io/github/v/release/yourmostak2/GarmentsOvertimeTracker?style=flat-square&label=version&color=2F3AA8" alt="Latest version"></a>
-  <a href="https://github.com/yourmostak2/GarmentsOvertimeTracker/releases"><img src="https://img.shields.io/github/downloads/yourmostak2/GarmentsOvertimeTracker/total?style=flat-square&label=downloads&color=2E7D32" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/Android-6.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 6.0 or newer">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-All%20Rights%20Reserved-B71C1C?style=flat-square" alt="License: All Rights Reserved"></a>
-  <a href="https://t.me/mygithubproject"><img src="https://img.shields.io/badge/Telegram-updates-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram updates"></a>
+  <a href="https://github.com/yourmostak2/GarmentsOvertimeTracker/releases/latest"><img src="Docs/btn-download.png" width="400" alt="Download APK"></a>
 </p>
 
 <p align="center">
-  <a href="#-screenshots">Screenshots</a> •
-  <a href="#-features">Features</a> •
-  <a href="#-how-duty-is-counted">Duty rules</a> •
-  <a href="#-download">Download</a> •
-  <a href="#-privacy">Privacy</a> •
-  <a href="#-license">License</a> •
-  <a href="#-বাংলায়">বাংলা</a>
+  <a href="https://t.me/mygithubproject"><img src="Docs/btn-telegram.png" width="150" alt="Telegram channel"></a>
+  &nbsp;
+  <a href="https://github.com/yourmostak2/GarmentsOvertimeTracker/releases/latest"><img src="Docs/btn-whatsnew.png" width="150" alt="What's new in the latest release"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yourmostak2/GarmentsOvertimeTracker/releases/latest"><img src="https://img.shields.io/github/v/release/yourmostak2/GarmentsOvertimeTracker?label=latest&color=5765E6&labelColor=171B33" alt="Latest version"></a>
+  <a href="https://github.com/yourmostak2/GarmentsOvertimeTracker/releases"><img src="https://img.shields.io/github/downloads/yourmostak2/GarmentsOvertimeTracker/total?label=downloads&color=5765E6&labelColor=171B33" alt="Total downloads"></a>
+</p>
+
+<p align="center">
+  <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
+  <a href="#features">Features</a> &nbsp;·&nbsp;
+  <a href="#install">Install</a> &nbsp;·&nbsp;
+  <a href="#privacy">Privacy</a> &nbsp;·&nbsp;
+  <a href="#বাংলায়">বাংলা</a>
 </p>
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 <table>
   <tr>
-    <th width="25%">🏠 Home</th>
-    <th width="25%">📅 Attendance</th>
-    <th width="25%">📊 Reports</th>
-    <th width="25%">⚙️ Settings</th>
+    <td width="50%" align="center"><a href="Docs/home.png"><img src="Docs/home.png" width="100%" alt="Home screen with net payable, OT amount and quick actions"></a><br><b>🏠 Home</b></td>
+    <td width="50%" align="center"><a href="Docs/attendance.png"><img src="Docs/attendance.png" width="100%" alt="Daily attendance with IN, OUT, status and monthly totals"></a><br><b>📅 Attendance</b></td>
   </tr>
   <tr>
-    <td><a href="Docs/home.png"><img src="Docs/home.png" width="100%" alt="Home screen with net payable, OT amount and quick actions"></a></td>
-    <td><a href="Docs/attendance.png"><img src="Docs/attendance.png" width="100%" alt="Daily attendance with IN, OUT, status and monthly totals"></a></td>
-    <td><a href="Docs/reports.png"><img src="Docs/reports.png" width="100%" alt="Attendance summary with days listed by status"></a></td>
-    <td><a href="Docs/settins.png"><img src="Docs/settins.png" width="100%" alt="Settings with language, theme, backup and updates"></a></td>
+    <td width="50%" align="center"><a href="Docs/reports.png"><img src="Docs/reports.png" width="100%" alt="Attendance summary with days listed by status"></a><br><b>📊 Reports</b></td>
+    <td width="50%" align="center"><a href="Docs/settins.png"><img src="Docs/settins.png" width="100%" alt="Settings with language, theme, backup and updates"></a><br><b>⚙️ Settings</b></td>
   </tr>
 </table>
 
@@ -50,37 +50,39 @@ A simple Android app made for garments workers, in English and বাংলা, 
 
 ---
 
-## ✨ Features
+## Why this app
 
-### 🧾 Daily work
-| Feature | What you get |
-|---|---|
-| 📅 **Attendance** | IN, OUT and status for every day: Present, General, OT, Friday, Govt, CL, ML and Absent |
-| ⏱️ **Overtime** | OT hours and OT amount are counted for you |
-| 🍱 **Bills** | Tiffin bill and night bill, at the rates you set |
-| 🛒 **Bazar / Advance** | Taken off your total for the month |
+At the end of the month, it can be hard to remember how many hours of overtime you worked or which nights had a bill. Enter your **IN, OUT and status** each day, and the app adds it up for you.
 
-### 💰 Your month
-| Feature | What you get |
-|---|---|
-| 💵 **Net Payable** | Salary, bonus, OT and bills, minus Bazar / Advance |
-| 📊 **Reports** | Attendance rate and the dates under each status |
-| 👥 **Employees** | Separate salary, bonus and rates for each one, editable at any time |
+## Features
 
-### 🛡️ Safe and handy
-| Feature | What you get |
-|---|---|
-| 🔐 **Sign in** | Email or Google account |
-| ☁️ **Sync** | Your records follow your account, and the app works offline after you sign in |
-| 💾 **Drive backup** | Back up to your own Google Drive, restore, and undo a restore |
-| 🔔 **Reminders** | Daily entry reminder, update alerts and a notification list |
-| 🔄 **In-app updates** | See what is new, then download and install inside the app |
-| 🎨 **Your style** | Light, Dark or System theme, with five colours |
-| 🌐 **Two languages** | English and বাংলা |
+**Every day**
+- 📅 **Attendance:** Present, General, OT, Friday, Govt, CL, ML and Absent
+- ⏱️ **Overtime:** OT hours and OT amount, counted for you
+- 🍱 **Bills:** tiffin bill and night bill, at the rates you set
+- 🛒 **Bazar / Advance:** taken off your total for the month
+
+**Every month**
+- 💵 **Net Payable:** salary, bonus, OT and bills, minus Bazar / Advance
+- 📊 **Reports:** attendance rate and the dates under each status
+- 👥 **Employees:** separate salary, bonus and rates for each one
+
+**Yours and safe**
+- 👤 **Profile:** your own name and photo
+- 🔐 **Sign in:** email or Google account
+- ☁️ **Sync:** records follow your account, and the app works offline after you sign in
+- 💾 **Drive backup:** back up to your own Google Drive, restore, and undo a restore
+- 🔔 **Reminders:** daily entry reminder and update alerts
+- 🔄 **In-app updates:** see what is new and install it from inside the app
+- 🎨 **Your style:** pure black dark theme, light theme or follow the phone, with five colours
 
 ---
 
-## 🧮 How duty is counted
+## How duty is counted
+
+<p align="center">
+  <img src="Docs/banner.png" width="100%" alt="A day from 8 AM to 12 AM: general duty until 5 PM, then 7 OT hours, with tiffin bill and night bill.">
+</p>
 
 | Your day | What you get |
 |---|---|
@@ -95,14 +97,12 @@ A simple Android app made for garments workers, in English and বাংলা, 
 
 ---
 
-## 📥 Download
+## Install
 
-| Step | What to do |
-|:---:|---|
-| **1** | Open the **[latest release](https://github.com/yourmostak2/GarmentsOvertimeTracker/releases/latest)** |
-| **2** | Download the file `OT-Tracker-v….apk` |
-| **3** | Open it on your phone. If asked, allow installs from your browser or file manager |
-| **4** | Sign in or register. With email, first open the verification link we send you |
+1. Tap **[Download APK](https://github.com/yourmostak2/GarmentsOvertimeTracker/releases/latest)**.
+2. On the page that opens, under **Assets**, tap the file that ends in **`.apk`**.
+3. Open the file. If your phone asks, allow installs from your browser or file manager.
+4. Sign in or register. With email, first open the verification link sent to you.
 
 **You need:** Android 6.0 or newer, and internet for the first sign-in.
 
@@ -136,9 +136,9 @@ A simple Android app made for garments workers, in English and বাংলা, 
 
 ---
 
-## 🔐 Privacy
+## Privacy
 
-- 📱 Your records are saved on your phone and synced to your account.
+- 📱 Your records and optional profile are saved on your phone and synced to your account.
 - 🔥 Account data is stored with Google Firebase, in a project run by the developer, who has administrative access to it.
 - 💾 Google Drive backups are kept in a hidden app folder in your own Drive.
 - 🚫 No ads and no analytics service.
@@ -148,7 +148,7 @@ A simple Android app made for garments workers, in English and বাংলা, 
 
 ---
 
-## 📄 License
+## License
 
 **Copyright © 2026 Mostak (@yourmostak2). All Rights Reserved.**
 
@@ -158,7 +158,7 @@ Read the full **[LICENSE](LICENSE)**.
 
 ---
 
-## 🇧🇩 বাংলায়
+## বাংলায়
 
 গার্মেন্টসে কাজ করেন? প্রতিদিনের **IN, OUT আর স্ট্যাটাস** দিন, বাকি হিসাব অ্যাপ করবে।
 
@@ -167,6 +167,7 @@ Read the full **[LICENSE](LICENSE)**.
 - 💵 বেতন, বোনাস ও বাজার/অ্যাডভান্স মিলিয়ে মাস শেষে কত পাবেন
 - 🔔 এন্ট্রি দিতে মনে করিয়ে দেওয়ার রিমাইন্ডার
 - 💾 নিজের গুগল ড্রাইভে ব্যাকআপ
+- 👤 নিজের নাম ও ছবি দিয়ে প্রোফাইল
 
 👉 **[অ্যাপ ডাউনলোড করুন](https://github.com/yourmostak2/GarmentsOvertimeTracker/releases/latest)**
 
@@ -174,14 +175,14 @@ Read the full **[LICENSE](LICENSE)**.
 
 ---
 
-## 💬 Help and feedback
+## Help and feedback
 
 Found a problem or have an idea? Open an [issue](https://github.com/yourmostak2/GarmentsOvertimeTracker/issues). Issues are public, so do not post passwords or personal salary details. Release news: [@mygithubproject](https://t.me/mygithubproject).
 
 This app is not connected with any factory or company.
 
-## 🙏 Credits
+## Credits
 
 [Capacitor](https://capacitorjs.com/) • [Firebase](https://firebase.google.com/) • [Lucide icons](https://lucide.dev/) • [Anek Bangla font](https://fonts.google.com/specimen/Anek+Bangla)
 
-<p align="center"><br><img src="Docs/logo.png" width="72" height="72" alt="Garments OT Tracker logo"><br><b>Made by <a href="https://github.com/yourmostak2">Mostak</a></b><br>⭐ If the app helps you, give this repository a star.</p>
+<p align="center"><br><b>Made with care by <a href="https://github.com/yourmostak2">Mostak</a></b><br>⭐ If the app helps you, give this repository a star.</p>
