@@ -1,6 +1,6 @@
 # Privacy Policy: Garments OT Tracker
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 Garments OT Tracker is an app for keeping your own attendance, overtime and salary records. This page explains what data the app uses, where it goes and what you can control. The developer is Mostak ([@yourmostak2](https://github.com/yourmostak2)).
 
@@ -9,12 +9,13 @@ Garments OT Tracker is an app for keeping your own attendance, overtime and sala
 - **Account:** your email address and, if you register with email, your name and a password. Passwords are handled by Firebase Authentication; the app does not save them with your records.
 - **Google sign-in:** if you use it, Google passes your sign-in to Firebase Authentication, which can include your name, email address and profile picture address.
 - **Your records:** employee names, employee codes, salary, bonus, OT rate, tiffin bill, night bill, daily attendance (status, IN and OUT times, bill choices) and Bazar / Advance entries (date, amount, note).
+- **Profile (optional):** the name and photo you set on the Account page. The app reads only the picture you pick. It is cropped and made smaller on your phone, and only that small copy is saved on the phone and synced to your account.
 
 If you enter details about other people as employees, make sure you are allowed to do so.
 
 ## What is stored on your phone
 
-- A copy of your records, so the app can work offline.
+- A copy of your records and profile, so the app can work offline.
 - Your settings, notification list, reminder setup and Google Drive connection details.
 - A temporary safety copy after a restore, so you can undo it.
 
@@ -24,7 +25,7 @@ Android's own backup is allowed for this app. If backup is turned on in your pho
 
 ## What is synced to your account
 
-When you are signed in, your records are synced with Google Firebase (Authentication and Cloud Firestore).
+When you are signed in, your records and profile are synced with Google Firebase (Authentication and Cloud Firestore).
 
 - The Firebase project is run by the developer. **The developer has administrative access to it, which includes account details and synced records.**
 - The database rules are set so that a signed-in user can read and change only their own record.
@@ -37,7 +38,7 @@ Nothing goes to Google Drive unless you connect it.
 
 - The app asks for access to its own hidden app folder in your Drive. This access does not let it open your other Drive files.
 - The app reads the email address of the connected Drive account, to show you which account is in use.
-- A backup contains your records, the email address you use to sign in to the app, the app version and the backup time.
+- A backup contains your records, your profile name and photo if you set them, the email address you use to sign in to the app, the app version and the backup time.
 - When automatic backup is on, the app makes a backup when you open it, if your data has changed and about a day has passed since the last one.
 - The app keeps the newest 5 backups for each app account and removes older ones.
 
@@ -72,6 +73,7 @@ Android libraries used by the app also add a few technical permissions for backg
 ## Your choices
 
 - Edit or delete employees and entries in the app.
+- Change your profile name, or change or remove your profile photo.
 - Turn reminders, update notifications and automatic backup on or off.
 - Disconnect Google Drive at any time.
 - **Delete your account** in the app. This deletes your synced record, your sign-in account and that account's data on the phone you use to delete it.
